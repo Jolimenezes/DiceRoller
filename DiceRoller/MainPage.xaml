@@ -11,14 +11,14 @@
                    FontAttributes="Bold"
                    Text="ROLADOR DE DADOS"
                    HorizontalTextAlignment="Center"
-                   TextColor="BlueViolet"/>
+                   TextColor="DarkGrey"/>
 
             <Label x:Name="Nr_Dado"
                    FontSize="Large"
                    FontAttributes="Bold"
                    Text="6"
                    HorizontalTextAlignment="Center"
-                   TextColor="BlueViolet"/>
+                   TextColor="DarkGray"/>
 
             <Picker x:Name="Dado_Picker"
                     Title="Quantidade de lados">
@@ -31,12 +31,14 @@
                         <x:Int32>100</x:Int32>
                     </x:Array>
                 </Picker.ItemsSource>
+                <Picker.SelectedIndex>1</Picker.SelectedIndex>
             </Picker>
 
             <Button
                 x:Name="RollerBtn"
                 Text="ROLAR O DADO" 
-                Clicked="RollerBtn_Clicked"/>
+                Clicked="RollerBtn_Clicked"
+                BackgroundColor="#722F37"/>
         </VerticalStackLayout>
     </ScrollView>
 </ContentPage>
